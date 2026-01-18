@@ -1,5 +1,4 @@
-const usermodel=require('../models/user.model');
-
+const userModel = require('../model/user.model');
 module.exports.createUser=async({
     firstname , lastname , email , password
 }) => {
