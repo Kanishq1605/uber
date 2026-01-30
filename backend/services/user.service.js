@@ -5,7 +5,7 @@ module.exports.createUser=async({
     if(!firstname || !password || !email){
         throw new Error('password name or email missing');
     }
-    const user =userModel.create({
+    const user = await userModel.create({
         fullname: {
             firstname,
             lastname
